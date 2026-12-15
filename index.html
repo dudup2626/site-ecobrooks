@@ -44,6 +44,9 @@ a{color:inherit}
 .tag i{width:7px;height:7px;border-radius:50%;background:var(--red)}
 .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.svlink{display:inline-flex;align-items:center;gap:10px;justify-self:start;margin-top:6px;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:translate .35s var(--ease),background .35s}
+.svlink:hover{translate:0 -2px;background:var(--red)}
+.svlink svg{transition:translate .35s var(--ease)}.svlink:hover svg{translate:4px 0}
 </style>
 </head>
 <body>
@@ -195,6 +198,7 @@ a{color:inherit}
           <h2 class="D rv">Porta a porta, no roteiro e no horário</h2>
           <p class="rv">Coleta domiciliar e comercial com caminhões compactadores e equipes de coletores uniformizadas. Roteiros, frequência e horários são definidos com o município e acompanhados todos os dias.</p>
           <ul class="list rv"><li>Caminhões compactadores de frota própria</li><li>Coletores com uniforme e EPI completos</li><li>Roteiros por setor, em turnos diurnos e noturnos</li><li>Transporte até a destinação final licenciada</li></ul>
+          <a class="svlink rv" href="servicos/coleta.html">Ver o serviço completo <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </article>

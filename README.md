@@ -16,6 +16,7 @@ Site de uma página da EcoBrooks com animações guiadas pela rolagem: as fotos 
 | `index.html` | Página completa (HTML, CSS e o script principal) |
 | `reveal.js` | Transição desenho → foto em WebGL, ativa só perto da tela |
 | `cena.js` | Cena desenhada do aterro: descarga, espalhamento, compactação e cobertura |
+| `servicos/` | Páginas de cada serviço (começando pela Coleta): desenho autoral animado, demonstração em etapas, mapa do roteiro e galeria |
 | `img/` | Fotos reais, desenhos gerados a partir delas, logo e vídeo da frota |
 
 Bibliotecas carregadas por CDN: GSAP + ScrollTrigger, Lenis e Lucide. Fontes: Anton e Archivo (Google Fonts).
