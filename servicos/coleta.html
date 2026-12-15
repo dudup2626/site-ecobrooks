@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Coleta de resíduos sólidos urbanos da EcoBrooks: caminhões compactadores de frota própria, coletores com EPI completo, roteiros por setor e destinação em aterro licenciado.">
 <meta property="og:title" content="Coleta de resíduos sólidos urbanos · EcoBrooks">
-<meta property="og:image" content="../img/coleta/d1.jpg">
+<meta property="og:image" content="../img/coleta/g11.jpg">
 <meta name="theme-color" content="#1e2a46">
 <link rel="icon" href="../img/logo.png">
 <title>Coleta de resíduos sólidos urbanos · EcoBrooks</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@100..125,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="servico.css">
 </head>
 <body>
@@ -32,20 +32,41 @@
 
 <main>
 <section class="sv-hero">
-  <div class="wrap grid">
+  <div class="wrap grid solo">
     <div>
       <span class="num rv">Serviço 01</span>
       <h1 class="D rv" style="margin-top:12px">Coleta de <em>resíduos</em> sólidos urbanos</h1>
+    </div>
+    <div class="side">
       <p class="lead rv">Coleta domiciliar e comercial com caminhões compactadores de frota própria e equipes de coletores uniformizadas, no roteiro, no dia e no turno combinados com o município.</p>
       <div class="acts rv"><a class="btn b1" href="#contato">Solicitar proposta</a><a class="btn b2" href="#como">Como é feito</a></div>
     </div>
-    <figure class="drawing rv" style="margin:0" id="cenaBox">
-      <svg id="cenaColeta" role="img" aria-label="Desenho animado: o caminhão compactador da EcoBrooks avança pela rua; um coletor recolhe o saco da calçada e joga na traseira, e o outro aciona a pá compactadora"></svg>
-      <span class="note hand" style="left:57%;top:29%">pá compactadora <b>↘</b></span>
-      <span class="note hand" style="left:85%;top:47%">EPI <b>✓</b></span>
-      <span class="sig hand">desenho EcoBrooks</span>
-      <button class="ctl" id="cenaPlay" aria-label="Pausar animação">❚❚</button>
-    </figure>
+  </div>
+</section>
+
+<section class="pista" id="pista" aria-label="Caminhão compactador da EcoBrooks atravessando a tela conforme a rolagem">
+  <div class="pst">
+    <div class="bigword" aria-hidden="true">COLETA · COLETA ·</div>
+    <div class="hl">
+      <div class="on"><span class="num">Frota própria</span><h2 class="D">Chega no roteiro, no dia e no <em>turno</em></h2></div>
+      <div><span class="num">Caminhão compactador</span><h2 class="D">Pronto para o <em>setor</em> inteiro</h2></div>
+      <div><span class="num">Próxima rua</span><h2 class="D">E segue até a última <em>casa</em></h2></div>
+    </div>
+    <div class="road"></div><div class="curb"></div>
+    <div class="truck" id="truck">
+      <div class="shadow"></div>
+      <div class="beam"></div>
+      <div class="speed" aria-hidden="true"><i style="top:10%;width:70%"></i><i style="top:34%;width:100%"></i><i style="top:58%;width:55%"></i><i style="top:82%;width:85%"></i></div>
+      <div class="dust" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <img class="body" src="../img/coleta/caminhao.webp" alt="Caminhão compactador da EcoBrooks, branco com a traseira verde e a marca na lateral" width="1272" height="548" fetchpriority="high">
+      <img class="hub hd" src="../img/coleta/roda-d.webp" alt="">
+      <img class="hub ht" src="../img/coleta/roda-t.webp" alt="">
+      <span class="co hide-m" style="left:6%;top:30%"><i></i><s></s><b>Motorista da equipe EcoBrooks</b></span>
+      <span class="co" style="left:40%;top:10%"><i></i><s></s><b>Caixa compactadora</b></span>
+      <span class="co" style="left:43%;top:60%"><i></i><s></s><b>Identificação em toda a frota</b></span>
+      <span class="co hide-m" style="left:70%;top:30%"><i></i><s></s><b>Pá compactadora traseira</b></span>
+    </div>
+    <div class="pmeter"><span>Entrada</span><span class="bar"><i id="pbar"></i></span><span>Saída</span></div>
   </div>
 </section>
 
@@ -81,12 +102,12 @@
     <div class="player rv" tabindex="0" aria-label="Demonstração da coleta em etapas">
       <div class="stage">
         <div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="frame"><img src="../img/coleta/d1-sk.jpg" alt=""><div class="ph"><img src="../img/coleta/d1.jpg" alt="Caminhão compactador da EcoBrooks com a marca na lateral"></div><div class="cap"><b>Caminhão e equipe</b><span class="hand">1 de 6</span></div></div>
-        <div class="frame"><img src="../img/coleta/d2-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d2.jpg" alt="Caminhão de coleta percorrendo uma avenida do setor" loading="lazy"></div><div class="cap"><b>Roteiro do setor</b><span class="hand">2 de 6</span></div></div>
-        <div class="frame"><img src="../img/coleta/d3-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d3.jpg" alt="Coletor caminhando até o caminhão com um saco de lixo na mão" loading="lazy"></div><div class="cap"><b>Recolhimento</b><span class="hand">3 de 6</span></div></div>
-        <div class="frame"><img src="../img/coleta/d4-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d4.jpg" alt="Contêiner verde encaixado e basculado na traseira do caminhão" loading="lazy"></div><div class="cap"><b>Contêineres</b><span class="hand">4 de 6</span></div></div>
-        <div class="frame"><img src="../img/coleta/d5-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d5.jpg" alt="Coletor acionando o comando da pá compactadora na traseira do caminhão" loading="lazy"></div><div class="cap"><b>Compactação</b><span class="hand">5 de 6</span></div></div>
-        <div class="frame"><img src="../img/coleta/d6-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d6.jpg" alt="Caminhão descarregando na frente de trabalho do aterro sanitário" loading="lazy"></div><div class="cap"><b>Destinação final</b><span class="hand">6 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d1-sk.jpg" alt=""><div class="ph"><img src="../img/coleta/d1.jpg" alt="Caminhão compactador da EcoBrooks, novo, saindo para o roteiro"></div><div class="cap"><b>Caminhão e equipe</b><span>1 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d2-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d2.jpg" alt="Caminhão de coleta percorrendo uma avenida do setor" loading="lazy"></div><div class="cap"><b>Roteiro do setor</b><span>2 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d3-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d3.jpg" alt="Coletor caminhando até o caminhão com um saco de lixo na mão" loading="lazy"></div><div class="cap"><b>Recolhimento</b><span>3 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d4-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d4.jpg" alt="Contêiner verde encaixado e basculado na traseira do caminhão" loading="lazy"></div><div class="cap"><b>Contêineres</b><span>4 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d5-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d5.jpg" alt="Coletor acionando o comando da pá compactadora na traseira do caminhão" loading="lazy"></div><div class="cap"><b>Compactação</b><span>5 de 6</span></div></div>
+        <div class="frame"><img src="../img/coleta/d6-sk.jpg" alt="" loading="lazy"><div class="ph"><img src="../img/coleta/d6.jpg" alt="Caminhão descarregando na frente de trabalho do aterro sanitário" loading="lazy"></div><div class="cap"><b>Destinação final</b><span>6 de 6</span></div></div>
       </div>
       <div>
         <ol class="steps" role="tablist">
@@ -105,7 +126,7 @@
 
 <section class="band">
   <div class="wrap rota">
-    <figure class="drawing rv" style="margin:0" id="rotaBox"><svg id="rotaMap" role="img" aria-label="Mapa desenhado de um setor: o caminhão sai da garagem e percorre todas as ruas, e cada ponto de coleta fica verde quando é atendido"></svg><span class="sig hand">roteiro ilustrativo</span></figure>
+    <figure class="drawing map rv" style="margin:0" id="rotaBox"><svg id="rotaMap" role="img" aria-label="Mapa de um setor: o caminhão sai da garagem e percorre todas as ruas, e cada ponto de coleta fica verde quando é atendido"></svg><span class="maplbl">Roteiro ilustrativo de um setor</span></figure>
     <div class="txt">
       <span class="num rv">Planejamento</span>
       <h2 class="D rv">Nenhuma rua fica para trás</h2>
@@ -128,6 +149,8 @@
       <button class="w4"><img src="../img/coleta/g08.jpg" alt="Coletores ao lado de uma caçamba cheia · GO" loading="lazy"></button>
       <button class="t4"><img src="../img/coleta/g05.jpg" alt="Coletor na traseira do caminhão compactador · GO" loading="lazy"></button>
       <button class="t4"><img src="../img/coleta/g09.jpg" alt="Dois coletores na traseira do caminhão · GO" loading="lazy"></button>
+      <button class="w6"><img src="../img/coleta/g12.jpg" alt="Caminhão compactador da EcoBrooks estacionado durante o roteiro · MS" loading="lazy"></button>
+      <button class="w6"><img src="../img/coleta/g11.jpg" alt="Caminhão compactador da EcoBrooks fazendo a curva numa rua do setor · MS" loading="lazy"></button>
       <button class="w4"><img src="../img/coleta/g10.jpg" alt="Equipe recolhendo restos de poda e resíduos na calçada · GO" loading="lazy"></button>
     </div>
   </div>
@@ -165,22 +188,16 @@
   </div>
 </footer>
 
-<script src="rough.js"></script>
-<script src="desenho-coleta.js"></script>
+<script src="rota.js"></script>
+<script src="pista.js"></script>
 <script src="servico.js"></script>
 <script>
 {
-  const cena = ColetaScene(document.getElementById('cenaColeta'));
-  let paused = false;
-  const box = document.getElementById('cenaBox'), btn = document.getElementById('cenaPlay');
-  let vis = false;
-  new IntersectionObserver(es => es.forEach(e => { vis = e.isIntersecting; vis && !paused ? cena.start() : cena.stop(); }), { threshold: .1 }).observe(box);
-  btn.addEventListener('click', () => { paused = !paused; btn.textContent = paused ? '▶' : '❚❚'; btn.setAttribute('aria-label', paused ? 'Reproduzir animação' : 'Pausar animação'); paused ? cena.stop() : vis && cena.start(); });
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { paused = true; cena.still(); btn.textContent = '▶'; }
   const cnt = document.getElementById('cnt'), cntT = document.getElementById('cntT');
   let lastN = -1;
   const rota = RotaMap(document.getElementById('rotaMap'), (n, tot) => { if (n !== lastN) { lastN = n; cnt.textContent = n; cntT.textContent = tot; } });
   whenVisible(document.getElementById('rotaBox'), rota);
+  Pista(document.getElementById('pista'));
 }
 </script>
 </body>
