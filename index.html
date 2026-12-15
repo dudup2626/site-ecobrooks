@@ -852,6 +852,7 @@ footer p+p{margin-top:4px}
       else if (!hasG && !reduce) it.pT = it === hero ? Math.min(1, t / 3.5) : rectProg(it.sec);
       it.p += (it.pT - it.p) * .12;
       if (!vis.has(it.box)) continue;
+      if (now - t0 < 4000) it.r.last = -1; // nos primeiros segundos o layout ainda muda: redesenha sempre
       it.r.draw(it === hero ? clamp((it.p - .12) / .88) : it.p);
       if (it.li) {
         it.li.forEach((li, i) => li.classList.toggle('ok', it.p > (i + 1) / (it.li.length + 1)));
@@ -918,7 +919,8 @@ footer p+p{margin-top:4px}
 
     const mm = gsap.matchMedia();
     mm.add('(min-width: 900px)', () => {
-      ScrollTrigger.create({ trigger: '#inicio', start: hdr, end: '+=130%', pin: true, anticipatePin: 1, onUpdate: s => { hero.pT = s.progress; } });
+      ScrollTrigger.create({ trigger: '#inicio', start: hdr, end: '+=130%', pin: true, anticipatePin: 1, onUpdate: s => { hero.pT = Math.max(s.progress, hero.intro || 0); } });
+      gsap.delayedCall(.4, () => gsap.to(hero, { intro: .34, duration: 1.8, ease: 'power2.out', onUpdate: () => { hero.pT = Math.max(hero.pT, hero.intro); } }));
       items.slice(1).filter(it => !it.own).forEach(it => ScrollTrigger.create({ trigger: it.sec, start: hdr, end: '+=110%', pin: true, anticipatePin: 1, onUpdate: s => { it.pT = s.progress; } }));
       const max = () => track.scrollWidth - track.clientWidth;
       const st = ScrollTrigger.create({ trigger: '#frota', start: hdr, end: () => '+=' + Math.max(1, max()), pin: true, invalidateOnRefresh: true, onUpdate: s => { track.scrollLeft = s.progress * max(); } });
