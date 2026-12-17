@@ -174,7 +174,9 @@
   keys.forEach(k => { const b = document.createElement('button'); b.dataset.k = k; if (L[k].uf === 'PR') b.classList.add('pr'); b.innerHTML = `<span>${L[k].nome}<br><small>${L[k].uf}</small></span><i>${porLocal[k].length}</i>`; places.appendChild(b); });
   if (window.L && L) {
     const map = window.L.map('mapa', { scrollWheelZoom: false, zoomControl: true }).setView([-20.3, -52.4], 6);
-    window.L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>', maxZoom: 18 }).addTo(map);
+    const esri = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
+    window.L.tileLayer(esri + 'World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', { attribution: 'Mapa: Esri, HERE, Garmin, &copy; colaboradores do OpenStreetMap', maxZoom: 16 }).addTo(map);
+    window.L.tileLayer(esri + 'World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}', { maxZoom: 16, pane: 'overlayPane' }).addTo(map);
     const mk = {};
     keys.forEach(k => {
       const cs = porLocal[k], on = cs.some(c => c.st !== 'e'), isNew = cs.some(c => c.novo);
