@@ -23,7 +23,7 @@
 .idx a b{font:400 clamp(26px,2.4vw,36px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
 .idx a span{color:#c3c9d6;font-size:15px}
 .idx a i{font-style:normal;color:#ff7a70;font:400 15px/1 Anton,Impact,sans-serif;letter-spacing:.06em}
-.blk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(40px,5vw,72px);margin-top:clamp(56px,7vw,100px)}
+.blk{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(40px,5vw,72px);margin-top:clamp(56px,7vw,100px)}
 .blk h2.D{font-size:clamp(36px,4.2vw,64px);margin-top:12px}
 .blk .txt{display:grid;gap:14px;color:var(--mute)}
 .rel{display:grid;gap:12px}
@@ -45,6 +45,43 @@
 .cm{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .cm li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:14px 16px;border-radius:14px;background:#f6f2ea;border:1px solid var(--line);color:var(--ink)}
 .cm svg{width:24px;height:24px;color:var(--red)}
+.sum{display:grid;gap:14px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpis div{padding:20px;border-radius:18px;background:var(--ink);color:#fff}
+.kpis b{display:block;font:400 clamp(40px,4.4vw,64px)/1 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
+.kpis span{display:block;margin-top:8px;color:#c3c9d6;font-size:14.5px;line-height:1.4}
+.kpis div:nth-child(2){background:var(--red)}.kpis div:nth-child(2) span{color:#ffe1de}
+.panel{padding:20px;border-radius:18px;background:#f6f2ea;border:1px solid var(--line)}
+.panel h3{font:400 22px/1 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:14px}
+.split{display:flex;height:44px;border-radius:12px;overflow:hidden;font:700 15px/44px Archivo,sans-serif;color:#fff}
+.split i{font-style:normal;padding:0 14px;white-space:nowrap;transition:flex-basis 1.4s var(--ease);flex-basis:50%}
+.split .f{background:#d4567a}.split .m{background:#2f5fa8;text-align:right}
+.comp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:end;height:190px;margin-top:18px}
+.comp div{display:grid;grid-template-rows:auto 1fr auto;height:100%;text-align:center;gap:6px}
+.comp em{font-style:normal;font-weight:700;font-size:15px}
+.comp s{align-self:end;display:block;border-radius:10px 10px 0 0;height:0;text-decoration:none;transition:height 1.4s var(--ease)}
+.comp .f s{background:#d4567a}.comp .m s{background:#2f5fa8}
+.comp small{color:var(--mute);font-size:13px;line-height:1.3}
+.grp{display:grid;gap:14px}
+.grp .row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:12px;align-items:center}
+.grp .row b{font-size:15px}
+.bars2{display:grid;gap:5px;position:relative}
+.bars2::after{content:"100%";position:absolute;left:calc(100% / 1.1);top:-16px;bottom:-4px;border-left:2px dashed rgba(30,42,70,.35);font:600 11px/1 Archivo,sans-serif;color:var(--mute);padding-left:4px}
+.grp .row:not(:first-child) .bars2::after{content:""}
+.bars2:has(.na)::after{display:none}
+.bars2 i{display:flex;align-items:center;justify-content:flex-end;height:22px;border-radius:6px;width:0;font:700 12.5px/1 Archivo,sans-serif;color:#fff;padding-right:8px;font-style:normal;transition:width 1.4s var(--ease);white-space:nowrap}
+.bars2 .a{background:var(--ink)}.bars2 .b{background:var(--red)}
+.bars2 .na{color:var(--mute);font-size:13.5px}
+.lg2{display:flex;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--mute);margin-bottom:12px}
+.lg2 span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--ink)}
+.lg2 span.b::before{background:var(--red)}
+.crit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.crit ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.crit li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.crit li svg{flex:none;width:20px;height:20px;color:#1d7a43;margin-top:2px}
+.src{color:var(--mute);font-size:13.5px}
+.inview .split i,.inview .comp s,.inview .bars2 i{transition-delay:.1s}
+@media(max-width:900px){.kpis,.crit{grid-template-columns:minmax(0,1fr)}.grp .row{grid-template-columns:minmax(0,1fr)}.comp{height:170px}}
 @media(max-width:900px){.t-hero .g,.blk,.idx,.law,.dados{grid-template-columns:minmax(0,1fr)}.rcard{grid-template-columns:auto minmax(0,1fr)}.rcard a{grid-column:1/-1;justify-self:start}}
 </style>
 </head>
@@ -82,7 +119,7 @@
         <h2 class="D rv">Relatório de Transparência Salarial</h2>
         <div class="txt rv" style="margin-top:16px">
           <p>O Relatório de Transparência Salarial e de Critérios Remuneratórios compara salários, remuneração e ocupação de cargos entre mulheres e homens. Ele é gerado pelo Ministério do Trabalho e Emprego com os dados informados pelas empresas e publicado duas vezes por ano, em março e em setembro.</p>
-          <p>A EcoBrooks publica aqui todos os seus relatórios, para consulta e download.</p>
+          <p>A EcoBrooks publica aqui todos os seus relatórios, para consulta e download. Ao lado, um resumo visual do relatório mais recente, com os mesmos números do documento oficial.</p>
         </div>
       </div>
       <div class="rel" id="rel"></div>
@@ -125,13 +162,43 @@
 <script>
 {
   const R = window.RELATORIOS_SALARIAIS || [], el = document.getElementById('rel');
-  const br = s => s ? s.split('-').reverse().join('/') : '';
+  const pc = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%';
+  const ok = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6"/></svg>';
   const pdf = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>';
-  if (!R.length) {
-    el.innerHTML = '<p class="empty">Os relatórios publicados pela EcoBrooks ficam disponíveis nesta seção para consulta e download.</p>';
-  } else {
-    el.innerHTML = R.map((r, i) => `<div class="rcard">${pdf}<div><b>Relatório de Transparência Salarial · ${r.periodo}</b><span>${r.publicado ? 'Publicado em ' + br(r.publicado) + ' · ' : ''}PDF gerado pelo Ministério do Trabalho e Emprego</span></div><a href="${r.arquivo}" target="_blank" rel="noopener">Abrir PDF</a></div>`).join('')
-      + `<div class="viewer"><iframe src="${R[0].arquivo}#view=FitH" title="Relatório de Transparência Salarial · ${R[0].periodo}"></iframe></div>`;
+  if (!R.length) { el.innerHTML = '<p class="empty">Os relatórios publicados pela EcoBrooks ficam disponíveis nesta seção para consulta e download.</p>'; }
+  else {
+    const r = R[0], x = r.resumo;
+    const maxC = Math.max(...x.composicao.map(c => c[1]));
+    el.innerHTML = `<div class="sum" id="sum">
+      <div class="kpis">
+        <div><b>${pc(x.salarioMediano)}</b><span>é quanto o salário contratual mediano das mulheres equivale ao dos homens</span></div>
+        <div><b>${pc(x.remuneracaoMedia)}</b><span>é quanto a remuneração média mensal das mulheres equivale à dos homens</span></div>
+        <div><b>${x.trabalhadores.toLocaleString('pt-BR')}</b><span>trabalhadores ativos em ${x.dataBase}</span></div>
+      </div>
+      <div class="panel"><h3>Equipe por sexo e raça/cor</h3>
+        <div class="split"><i class="f" data-w="${x.mulheres}">Mulheres ${pc(x.mulheres)}</i><i class="m" data-w="${x.homens}">Homens ${pc(x.homens)}</i></div>
+        <div class="comp">${x.composicao.map(c => `<div class="${c[2]}"><em>${pc(c[1])}</em><s data-h="${(c[1] / maxC * 100).toFixed(1)}"></s><small>${c[0]}</small></div>`).join('')}</div>
+      </div>
+      <div class="panel"><h3>Mulheres em relação aos homens, por grupo de ocupação</h3>
+        <div class="lg2"><span>Remuneração mensal média</span><span class="b">Salário contratual mediano</span></div>
+        <div class="grp">${x.grupos.map(g => `<div class="row"><b>${g[0]}</b><div class="bars2">${g[1] == null ? '<span class="na">Sem cálculo pelo MTE (grupo sem pessoas suficientes de um dos sexos)</span>' : `<i class="a" data-w="${g[1]}">${pc(g[1])}</i><i class="b" data-w="${g[2]}">${pc(g[2])}</i>`}</div></div>`).join('')}</div>
+      </div>
+      <div class="crit">
+        <div class="panel"><h3>Critérios de remuneração</h3><ul>${x.criterios.map(c => `<li>${ok}${c}</li>`).join('')}</ul></div>
+        <div class="panel"><h3>Ações para a diversidade</h3><ul>${x.acoes.map(c => `<li>${ok}${c}</li>`).join('')}</ul></div>
+      </div>
+      <p class="src">Fonte: ${r.fonte}. Resumo fiel ao relatório oficial abaixo.</p>
+    </div>`
+      + R.map(q => `<div class="rcard">${pdf}<div><b>Relatório de Transparência Salarial · ${q.periodo}</b><span>PDF oficial gerado pelo Ministério do Trabalho e Emprego · CNPJ 71.777.700/0001-35</span></div><a href="${q.arquivo}" target="_blank" rel="noopener">Abrir PDF</a></div>`).join('')
+      + `<div class="viewer"><iframe src="${r.arquivo}#view=FitH" title="Relatório de Transparência Salarial · ${r.periodo}" loading="lazy"></iframe></div>`;
+    const sum = document.getElementById('sum');
+    const go = () => {
+      sum.querySelectorAll('.split i').forEach(i => i.style.flexBasis = i.dataset.w + '%');
+      sum.querySelectorAll('.comp s').forEach(s => s.style.height = s.dataset.h + '%');
+      sum.querySelectorAll('.bars2 i').forEach(i => i.style.width = (i.dataset.w / 1.1) + '%');
+    };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) go();
+    else new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { go(); o.disconnect(); } }), { threshold: .15 }).observe(sum);
   }
 }
 </script>

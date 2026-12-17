@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dudup2626.github.io/site-ecobrooks/sitemap.xml
