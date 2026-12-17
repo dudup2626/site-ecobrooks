@@ -17,6 +17,8 @@ Site de uma página da EcoBrooks com animações guiadas pela rolagem: as fotos 
 | `reveal.js` | Transição desenho → foto em WebGL, ativa só perto da tela |
 | `cena.js` | Cena desenhada do aterro: descarga, espalhamento, compactação e cobertura |
 | `servicos/` | Páginas de cada serviço (começando pela Coleta): desenho autoral animado, demonstração em etapas, mapa do roteiro e galeria |
+| `contratos.html` | Contratos públicos com mapa, filtros e link para o PNCP (dados em `dados/contratos.js`) |
+| `transparencia.html` | Portal de transparência: relatório de transparência salarial (PDFs em `docs/transparencia/`, lista em `dados/transparencia.js`), compromissos e dados da empresa |
 | `img/` | Fotos reais, desenhos gerados a partir delas, logo e vídeo da frota |
 
 Bibliotecas carregadas por CDN: GSAP + ScrollTrigger, Lenis e Lucide. Fontes: Anton e Archivo (Google Fonts).

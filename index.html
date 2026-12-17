@@ -47,6 +47,7 @@ a{color:inherit}
 .svlink{display:inline-flex;align-items:center;gap:10px;justify-self:start;margin-top:6px;padding:12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:translate .35s var(--ease),background .35s}
 .svlink:hover{translate:0 -2px;background:var(--red)}
 .svlink svg{transition:translate .35s var(--ease)}.svlink:hover svg{translate:4px 0}
+.flinks{margin-bottom:8px}.flinks a{color:#fff;font-weight:600}
 </style>
 </head>
 <body>
@@ -68,7 +69,7 @@ a{color:inherit}
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="EcoBrooks, início"><img src="img/logo.png" alt="EcoBrooks Soluções Sustentáveis" width="323" height="104"></a>
-    <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#frota">Frota</a><a href="#rua">Na rua</a><a href="#estrutura">Estrutura</a></nav>
+    <nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#missao">Missão</a><a href="contratos.html">Contratos</a><a href="transparencia.html">Transparência</a><a href="#frota">Frota</a></nav>
     <a class="btn b1" href="#contato">Fale conosco</a>
   </div>
 </header>
@@ -116,9 +117,71 @@ a{color:inherit}
 </style>
 <section class="facts" aria-label="Destaques">
   <div class="wrap">
-    <div class="fact rv"><b>GO <em>·</em> MS <em>·</em> SP</b><p>Contratos de limpeza urbana, predial e de aterro com prefeituras e órgãos públicos em três estados.</p></div>
+    <div class="fact rv"><b>GO <em>·</em> MS <em>·</em> SP <em>·</em> PR</b><p>Contratos de limpeza urbana, predial e de aterro com prefeituras e órgãos públicos em quatro estados.</p></div>
     <div class="fact rv"><b>Dia <em>&amp;</em> noite</b><p>Coleta noturna com caminhão compactador e equipes de varrição em turnos programados.</p></div>
     <div class="fact rv"><b>Foto <em>+</em> GPS</b><p>Cada serviço registrado em relatório fotográfico com data e localização, entregue ao contratante.</p></div>
+  </div>
+</section>
+
+<style>
+#missao{background:var(--paper)}
+.mv-h{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px 60px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.mv-h h2.D{font-size:clamp(46px,6vw,96px)}
+.mv-h p{color:var(--mute);font-size:18px;max-width:46ch}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mv article{position:relative;overflow:hidden;border-radius:24px;padding:clamp(26px,3.4vw,44px);min-height:280px;display:grid;align-content:space-between;gap:24px}
+.mv .mvA{background:var(--ink);color:#fff}
+.mv .mvB{background:var(--red);color:#fff}
+.mv article span{font:400 15px/1 Anton,Impact,sans-serif;letter-spacing:.08em;opacity:.75}
+.mv article h3{font:400 clamp(40px,4.4vw,68px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;margin:10px 0 0}
+.mv article p{font-size:clamp(18px,1.6vw,22px);line-height:1.45;max-width:34ch}
+.mv article::after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;border-radius:50%;border:30px solid rgba(255,255,255,.07)}
+.vals{margin-top:16px;border-radius:24px;background:#f6f2ea;border:1px solid var(--line);padding:clamp(24px,3.4vw,40px)}
+.vals .vh{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.vals .vh h3{font:400 clamp(40px,4.4vw,68px)/.95 Anton,Impact,sans-serif;text-transform:uppercase;margin:0}
+.vals ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.vals li{padding:20px;border-radius:18px;background:#fff;border:1px solid var(--line);transition:translate .35s var(--ease),border-color .35s}
+.vals li:hover{translate:0 -4px;border-color:var(--red)}
+.vals li b{display:flex;align-items:center;gap:10px;font-size:18px;margin-bottom:6px}
+.vals li b i{font-style:normal;font:400 15px/1 Anton,Impact,sans-serif;color:var(--red)}
+.vals li p{color:var(--mute);font-size:15px;line-height:1.5}
+.onde{margin-top:16px;display:grid;grid-template-columns:minmax(0,1.2fr) repeat(3,minmax(0,.6fr)) auto;gap:14px 24px;align-items:center;border-radius:24px;padding:22px 26px;background:var(--ink);color:#fff}
+.onde h3{font:400 clamp(28px,2.6vw,40px)/1 Anton,Impact,sans-serif;text-transform:uppercase}
+.onde p{color:#aeb6c8;font-size:15px;margin-top:4px}
+.onde .n b{display:block;font:400 clamp(34px,3vw,48px)/1 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}
+.onde .n span{color:#aeb6c8;font-size:13.5px}
+.onde .lk{display:grid;gap:8px}
+.onde .lk a{display:inline-flex;justify-content:space-between;gap:12px;padding:12px 18px;border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:700;white-space:nowrap;transition:background .3s,color .3s}
+.onde .lk a:hover{background:var(--red);color:#fff}
+.onde .lk a.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+@media(max-width:900px){.mv-h,.mv{grid-template-columns:minmax(0,1fr)}.vals ul{grid-template-columns:minmax(0,1fr)}.onde{grid-template-columns:repeat(3,minmax(0,1fr))}.onde>div:first-child,.onde .lk{grid-column:1/-1}}
+</style>
+<section id="missao" class="band" aria-label="Missão, visão e valores">
+  <div class="wrap">
+    <div class="mv-h"><div><span class="num rv">Quem somos</span><h2 class="D rv" style="margin-top:12px">Missão, visão e valores</h2></div>
+      <p class="rv">O que move a EcoBrooks em cada contrato, da coleta na rua à limpeza de um prédio público.</p></div>
+    <div class="mv">
+      <article class="mvA rv"><div><span>01 · MISSÃO</span><h3>Cidades limpas, todos os dias</h3></div><p>Manter cidades e prédios públicos limpos com serviço contínuo, equipe valorizada e prestação de contas transparente a cada contratante.</p></article>
+      <article class="mvB rv"><div><span>02 · VISÃO</span><h3>Referência no setor público</h3></div><p>Ser reconhecida como referência em limpeza urbana, limpeza predial e gestão de resíduos para o poder público, pela pontualidade, pela frota própria e pela transparência.</p></article>
+    </div>
+    <div class="vals rv">
+      <div class="vh"><div><span class="num">03 · Valores</span><h3 style="margin-top:10px">No que acreditamos</h3></div></div>
+      <ul>
+        <li><b><i>01</i>Transparência</b><p>Contratos, medições e relatórios abertos para quem contrata e para a sociedade.</p></li>
+        <li><b><i>02</i>Segurança em primeiro lugar</b><p>EPI completo, treinamento e frota revisada antes de cada turno.</p></li>
+        <li><b><i>03</i>Respeito às pessoas</b><p>Igualdade salarial, ambiente sem assédio e valorização de quem trabalha na rua.</p></li>
+        <li><b><i>04</i>Compromisso com o contrato</b><p>Roteiro, dia e turno cumpridos, com equipe e equipamento próprios.</p></li>
+        <li><b><i>05</i>Responsabilidade ambiental</b><p>Destinação correta dos resíduos e operação de aterro dentro das normas.</p></li>
+        <li><b><i>06</i>Melhoria contínua</b><p>Registro fotográfico e indicadores para corrigir rápido e fazer melhor.</p></li>
+      </ul>
+    </div>
+    <div class="onde rv">
+      <div><h3>Onde atuamos</h3><p>Contratos públicos com mapa, valores e link para o PNCP.</p></div>
+      <div class="n"><b id="oV">–</b><span>contratos vigentes ou a iniciar</span></div>
+      <div class="n"><b id="oM">–</b><span>municípios e órgãos atendidos</span></div>
+      <div class="n"><b id="oU">–</b><span>estados</span></div>
+      <div class="lk"><a href="contratos.html">Ver contratos e mapa <span aria-hidden="true">→</span></a><a class="o" href="transparencia.html">Portal de transparência <span aria-hidden="true">→</span></a></div>
+    </div>
   </div>
 </section>
 
@@ -751,10 +814,15 @@ footer p+p{margin-top:4px}
 <footer>
   <div class="wrap">
     <span class="lg"><img src="img/logo.png" alt="EcoBrooks" width="323" height="104"></span>
-    <div><p><b style="color:#fff">ECOBROOKS SOLUÇÕES SUSTENTÁVEIS LTDA</b> · CNPJ 71.777.700/0001-35 · CREA/MS 18313</p><p>Avenida Advogado Rosário Congro, 2900, Jardim Angélica, Três Lagoas/MS, CEP 79611-010</p></div>
+    <div><p class="flinks"><a href="contratos.html">Contratos públicos</a> · <a href="transparencia.html">Portal de transparência</a> · <a href="#missao">Missão, visão e valores</a></p><p><b style="color:#fff">ECOBROOKS SOLUÇÕES SUSTENTÁVEIS LTDA</b> · CNPJ 71.777.700/0001-35 · CREA/MS 18313</p><p>Avenida Advogado Rosário Congro, 2900, Jardim Angélica, Três Lagoas/MS, CEP 79611-010</p></div>
   </div>
 </footer>
 
+<script src="dados/contratos.js"></script>
+<script>
+{ const h = new Date(); h.setHours(0,0,0,0); const C = (window.CONTRATOS||[]).filter(c => new Date(c.fim + 'T00:00:00') >= h); const set = (id, v) => { const e = document.getElementById(id); if (e) e.textContent = v; };
+  addEventListener('DOMContentLoaded', () => { set('oV', C.length); set('oM', new Set(C.flatMap(c => c.local.map(k => k.startsWith('utfpr') ? 'utfpr' : k))).size); set('oU', new Set(C.map(c => window.LOCAIS[c.local[0]].uf)).size); }); }
+</script>
 <script src="reveal.js"></script>
 <script src="cena.js"></script>
 <script src="https://unpkg.com/lucide@latest"></script>
